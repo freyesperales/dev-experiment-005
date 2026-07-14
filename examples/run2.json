@@ -1,0 +1,47 @@
+{
+  "task": "which-magazine-first",
+  "spans": [
+    {
+      "name": "execute_tool finish",
+      "kind": "INTERNAL",
+      "start_time_unix_nano": 1300,
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "finish",
+        "gen_ai.tool.call.arguments": "{\"answer\": \"Arthur's Magazine\"}",
+        "gen_ai.tool.call.status": "ok"
+      }
+    },
+    {
+      "name": "execute_tool web_search",
+      "kind": "INTERNAL",
+      "start_time_unix_nano": 1200,
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "gen_ai.tool.call.arguments": "{\"query\": \"First for Women founded\"}",
+        "gen_ai.tool.call.status": "ok"
+      }
+    },
+    {
+      "name": "execute_tool web_search",
+      "kind": "INTERNAL",
+      "start_time_unix_nano": 1100,
+      "attributes": {
+        "gen_ai.operation.name": "execute_tool",
+        "gen_ai.tool.name": "web_search",
+        "gen_ai.tool.call.arguments": "{\"query\": \"Arthur's Magazine founded\"}",
+        "gen_ai.tool.call.status": "ok"
+      }
+    },
+    {
+      "name": "chat gpt-agent",
+      "kind": "CLIENT",
+      "start_time_unix_nano": 1000,
+      "attributes": {
+        "gen_ai.operation.name": "chat",
+        "gen_ai.request.model": "agent-lm"
+      }
+    }
+  ]
+}

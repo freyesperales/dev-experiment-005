@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "forkpoint"
+version = "0.1.0"
+description = "Localize where AI agents fork across repeated runs of the same task — a deterministic, LLM-free behavioral fork-point analyzer for agent execution traces."
+readme = "README.md"
+requires-python = ">=3.11"
+license = { text = "MIT" }
+authors = [{ name = "freyesperales" }]
+keywords = ["ai-agents", "observability", "opentelemetry", "gen-ai", "non-determinism", "testing"]
+classifiers = [
+  "Programming Language :: Python :: 3",
+  "License :: OSI Approved :: MIT License",
+  "Topic :: Software Development :: Testing",
+]
+# Zero runtime dependencies — standard library only.
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+forkpoint = "forkpoint.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/freyesperales/dev-experiment-005"
+
+[tool.setuptools]
+packages = ["forkpoint"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
